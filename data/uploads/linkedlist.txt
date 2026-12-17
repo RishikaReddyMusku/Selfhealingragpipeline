@@ -1,0 +1,99 @@
+LINKED LIST INTERVIEW QUESTIONS
+
+if not head or not head.next :
+return head
+BASIC
+
+1. Traverse a Linked List
+2. Count Nodes in a Linked List
+3. Search an Element in a Linked List
+4. Insert at Beginning
+5. Insert at End
+6. Insert at Given Position
+7. Delete First Node
+8. Delete Last Node
+9. Delete Node at Given Position
+10. Find Length of Linked List
+
+INTERMEDIATE
+
+11. Reverse a Linked List
+12. Reverse a Linked List Recursively
+13. Find Middle of Linked List
+14. Find Nth Node From End
+15. Detect Loop/Cycle in Linked List
+16. Find Starting Point of Loop
+17. Remove Loop from Linked List
+18. Check if Linked List is Palindrome
+19. Merge Two Sorted Linked Lists
+20. Remove Duplicates from Sorted Linked List 
+
+ADVANCED
+
+21. Intersection of Two Linked Lists
+22. Find Intersection Point of Two Linked Lists
+23. Rotate Linked List by K Places
+24. Pairwise Swap Nodes----first sec prev
+25. Segregate Even and Odd Nodes-----disconnect
+26. Sort Linked List (Merge Sort)
+27. Flatten a Multi-Level Linked List----merge with bottom pointers
+28. Clone Linked List with Random Pointer
+29. Add Two Numbers Represented by Linked Lists
+30. Multiply Two Numbers Represented by Linked Lists
+
+FAANG / LEETCODE FAVORITES
+
+31. Remove Nth Node From End
+32. Swap Nodes in Pairs
+33. Reverse Nodes in K Group
+34. Partition List---- use dummy pointers
+35. Reorder List--while second:
+36. Odd-Even Linked List--odd even pointers with evenhead to attach at end then while even and even.next:
+37. Sort List
+38. Copy List with Random Pointer
+39. LRU Cache
+40. LFU Cache------------------------------------------------------------------------------
+
+DOUBLY LINKED LIST------------------------
+
+41. Insert in Doubly Linked List
+42. Delete in Doubly Linked List
+43. Reverse Doubly Linked List
+44. Find Pairs With Given Sum in DLL
+45. LRU Cache Using Doubly Linked List
+
+CIRCULAR LINKED LIST---------------------
+
+46. Detect Circular Linked List
+47. Insert in Circular Linked List
+48. Delete in Circular Linked List
+49. Split Circular Linked List into Two Halves
+50. Josephus Problem
+
+MOST IMPORTANT FOR INTERVIEWS
+
+1. Reverse Linked List
+2. Reverse Linked List Recursively
+3. Find Middle of Linked List
+4. Find Nth Node From End
+5. Detect Cycle in Linked List
+6. Find Starting Point of Cycle
+7. Remove Nth Node From End
+8. Merge Two Sorted Linked Lists
+9. Check Palindrome Linked List
+10. Intersection of Two Linked Lists
+11. Rotate Linked List by K Places
+12. Sort Linked List (Merge Sort)
+13. Flatten a Multi-Level Linked List
+14. Clone Linked List with Random Pointer
+15. Add Two Numbers Represented by Linked Lists
+16. Multiply Two Numbers Represented by Linked Lists
+17. Reorder List
+18. Odd-Even Linked List
+19. Reverse Nodes in K Group
+20. LRU Cache
+21. LFU Cache--------------------------------------------------------------------------
+22. Copy List with Random Pointer
+23. Partition List
+24. Swap Nodes in Pairs
+25. Pairwise Swap Nodes

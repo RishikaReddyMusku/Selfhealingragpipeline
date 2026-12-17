@@ -1,0 +1,39 @@
+Heaps
+
+Find the Kth Largest Element in an Array
+Last Stone Weight
+K Closest Points to Origin
+Sort Characters By Frequency
+Top K Frequent Elements
+
+Medium
+Merge K Sorted Lists
+Kth Smallest Element in a Sorted Matrix
+Task Scheduler
+Reorganize String
+Meeting Rooms II
+Furthest Building You Can Reach
+Find Median from Data Stream
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+======================================================
+IPO
+Smallest Range Covering Elements from K Lists
+Sliding Window Median
+Minimum Cost to Hire K Workers
+Trapping Rain Water II
+Swim in Rising Water
+Find K Pairs with Smallest Sums
+
